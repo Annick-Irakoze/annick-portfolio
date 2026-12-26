@@ -1,0 +1,30 @@
+main {
+max-width: 900px;
+margin: 0 auto;
+padding: 40px 20px;
+font-family: Arial, sans-serif;
+text-align: center;
+}
+
+.grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+gap: 16px;
+margin-top: 20px;
+}
+
+.card {
+border: 1px solid #ddd;
+border-radius: 12px;
+padding: 20px;
+text-align: left;
+}
+
+.skills {
+color: #555;
+font-size: 14px;
+}
+
+a {
+color: #2563eb;
+}
